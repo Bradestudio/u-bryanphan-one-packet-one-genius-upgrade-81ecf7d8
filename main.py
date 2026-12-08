@@ -13,6 +13,15 @@ to every strand instead of a thin, watery soup.
 
 import os
 
+# Why these two steps, and why in this order:
+# 1. Toasting the dry brick first (before any water touches it) lets the
+#    noodle surface brown and develop nutty aromas; once wet, the same
+#    browning is impossible, so the toast must come before the boil.
+# 2. Boiling in half the water keeps the starch the noodles release
+#    concentrated instead of diluted, so the cooking liquid turns into a
+#    glossy sauce rather than a thin soup. The packet seasoning is left
+#    untouched: the upgrade is technique only, nothing extra to buy.
+
 ENTRY = (
     "Toast the dry noodle brick until its edges bronze and smell nutty, "
     "then boil it in half the water so the starch thickens the broth into "
