@@ -1,0 +1,31 @@
+Prompt-file — One Packet, One Genius Upgrade (round 1)
+
+Tugas: bangun entry round 1 untuk bounty make.fun
+"One Packet, One Genius Upgrade" (slug
+u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8), hadiah $2
+winner-takes-all, gratis, deadline 9 Des 2026 07:00 WIB, cutoff ronde
+blind 1: 8 Des 2026 15:00 WIB.
+
+Yang dibangun: program main.py (Python stdlib-only, tanpa network) yang
+menulis /output/entry.txt berisi SATU kalimat, 178 karakter:
+
+"Toast the dry noodle brick until its edges bronze and smell nutty, then
+boil it in half the water so the starch thickens the broth into a glossy
+sauce that clings to the strands."
+
+Ide: satu teknik, dua efek. Panggang dulu mie kering sebelum direbus
+(aroma nutty, warna bronze — kedalaman rasa ala restoran yang tidak
+bisa ditiru bumbu instan), lalu rebus dengan setengah air supaya pati
+mie sendiri mengentalkan kuah jadi saus glossy yang menempel di mie,
+bukan kuah encer. Bukan telur, keju, atau chili oil — trik dapur yang
+bisa dilakukan malam ini hanya dengan isi bungkusnya.
+
+Verifikasi: diuji dari direktori bersih dengan `python3 -P -s`,
+exit 0, output 178 karakter, 1 kalimat. Kit-check: 4 passed
+(competition_open, snapshot, license_osi, entrypoint); 1 fail yang
+diharapkan, transcripts_present (dibuat saat submit nanti); sisanya
+skip / checked at submission (repo Public dibuat Andi).
+
+Repo Public yang nanti dibuat Andi:
+Bradestudio/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.
+JANGAN submit dari builder ini; submit dilakukan parent.
